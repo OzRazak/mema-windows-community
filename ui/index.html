@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mema Community</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <img src="icon.png" alt="" width="46" height="46" />
+    <div><strong>Mema</strong><small>COMMUNITY EDITION</small></div>
+    <button id="browser">Open in browser ↗</button
+    ><button class="gold" id="workspace">Online workspace ↗</button>
+  </header>
+  <main>
+    <small>ON THIS PC</small>
+    <h1>Guest check-in</h1>
+    <p id="intro"></p>
+    <div class="columns">
+      <section>
+        <form id="editor">
+          <label>Guest name<input id="title" maxlength="120" required /></label>
+          <div id="options"></div>
+          <label
+            >Event or table<textarea
+              id="body"
+              maxlength="20000"
+              rows="5"
+            ></textarea>
+          </label>
+          <div class="actions">
+            <button class="gold" id="save">Add entry</button
+            ><button type="reset" id="cancel" hidden>Cancel</button>
+          </div>
+        </form>
+      </section>
+      <section>
+        <div class="filter">
+          <input
+            id="search"
+            type="search"
+            placeholder="Search entries"
+            aria-label="Search entries"
+          /><strong id="count"></strong>
+        </div>
+        <div id="entries"></div>
+      </section>
+    </div>
+    <p role="status" id="notice"></p>
+    <footer>
+      Local entries stay in this Windows profile. The online workspace is
+      separate and may require sign-in.
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</html>
